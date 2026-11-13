@@ -1,6 +1,6 @@
 <div align="center">
   <p>🎯</p>
-  <h1>Rewind for Todoist</h1>
+  <h1>Rewind for Todoist - analytics and dashboard </h1>
   <p><strong>Your weekly review got an upgrade.</strong></p>
   <p>
     <a href="https://todoist.julesbertolino.fr">Live app</a> •
